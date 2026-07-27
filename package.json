@@ -16,12 +16,12 @@
     "deploy": "npm run build && firebase deploy --only hosting --project starting-project-e6700"
   },
   "dependencies": {
-    "@google/genai": "^2.10.0",
-    "firebase": "^12.15.0",
-    "katex": "^0.17.0",
-    "openai": "^6.45.0",
-    "react": "^19.2.6",
-    "react-dom": "^19.2.6"
+    "@google/genai": "^2.13.0",
+    "firebase": "^12.16.0",
+    "katex": "^0.18.1",
+    "openai": "^6.49.0",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
