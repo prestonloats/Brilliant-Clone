@@ -16,19 +16,19 @@
     "deploy": "npm run build && firebase deploy --only hosting --project starting-project-e6700"
   },
   "dependencies": {
-    "@google/genai": "^2.10.0",
-    "firebase": "^12.15.0",
-    "katex": "^0.17.0",
+    "@google/genai": "^2.15.0",
+    "firebase": "^12.17.0",
+    "katex": "^0.18.1",
     "openai": "^6.45.0",
-    "react": "^19.2.6",
-    "react-dom": "^19.2.6"
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@types/katex": "^0.16.8",
     "@types/node": "^24.12.3",
-    "@types/react": "^19.2.14",
-    "@types/react-dom": "^19.2.3",
+    "@types/react": "^19.2.18",
+    "@types/react-dom": "^19.2.4",
     "@vitejs/plugin-react": "^6.0.1",
     "esbuild": "^0.28.1",
     "eslint": "^10.3.0",
